@@ -41,10 +41,11 @@ def realizarVenda():
         print(f"Desculpe, só temos {produto['estoque']} unidades disponíveis.")
         return
 
+    calcularVenda(produto, qtd, nomeCliente)
+
     print(
         f"Venda realizada! {nomeCliente} comprou {qtd} {produto['nome']}(s). Estoque restante: {produto['estoque']}\n"
     )
-    calcularVenda(produto, qtd, nomeCliente)
 
 
 def calcularVenda(
